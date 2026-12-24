@@ -2,20 +2,24 @@
 
 Download prices, discounts and availability of hotels, apartments and guest houses on Szallas.hu for any destination and travel dates as JSON, CSV or Excel.
 
+Szallas.hu is a Hungarian booking site for stays in Hungary, Croatia and other countries.
+
 These examples use the [Szallas.hu Hotel Scraper](https://apify.com/knagymate/szallas-scraper), a hosted Actor on Apify. You need a free Apify account and an API token; you don't have to host anything. The repository holds client examples only, the Actor itself runs on Apify.
 
 > **Disclosure:** I am the author and maintainer of this Actor. This project is independent and is not affiliated with or endorsed by Szallas.hu.
 
 ## What you get
 
-- Total price and price per night in HUF, taxes and fees included
-- Original price and discount in percent
-- Meal plan, free cancellation with its last day, and SZÉP card acceptance
-- Guest score, number of reviews and star rating
-- Property type, city, country and coordinates
-- Sold-out properties stay in the results with a flag
+- **Total price and price per night** in HUF, taxes and fees included (`totalPrice`, `pricePerNight`)
+- **Original price and discount** in percent (`originalTotalPrice`, `discountPercent`)
+- **Meal plan** and SZÉP card acceptance (`boardType`, `acceptsSzepCard`)
+- **Free cancellation** with its last day (`freeCancellation`, `freeCancellationUntil`)
+- **Guest score**, number of reviews and star rating (`reviewScore`, `reviewCount`, `starRating`)
+- **Property type, city, country** and coordinates (`propertyType`, `address`, `location`)
+- **Sold-out properties** stay in the results with a flag (`isSoldOut`)
+- **Filters** for price, guest score, meal plan, wellness, Budapest district and more (`maxPrice`, `minReviewScore`, `boardTypes`, `wellness`, `budapestDistricts`)
 
-All fields are described in [FIELDS.md](FIELDS.md). [sample/sample.csv](sample/sample.csv) has 60 real rows.
+[FIELDS.md](FIELDS.md) describes every input and output field, with types, defaults and allowed values. [sample/sample.csv](sample/sample.csv) has 60 real rows.
 
 ## Who it is for
 
@@ -98,21 +102,9 @@ python to_csv.py <dataset ID> results.csv
 python to_csv.py <dataset ID> results.xlsx
 ```
 
-## What it costs
-
-You pay per result plus a small start fee. ~1,000 properties ≈ $5.00 on the Free plan.
-
-| Results | Free plan | Gold plan and above, about |
-|---|---|---|
-| 50 properties | $0.25 | $0.10 |
-| 1,000 properties | $5.00 | $2.00 |
-| 10,000 properties | $50.00 | $20.00 |
-
-Prices as of December 2026; the [Store page](https://apify.com/knagymate/szallas-scraper) always shows the current ones. The examples stop at 50 properties, and the quick start scripts also set a $0.50 limit per run.
-
 ## Use cases
 
-Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own.
+Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own. Every example stops at 50 properties or fewer.
 
 | Use case | What it does | Input | Store |
 |---|---|---|---|
@@ -123,17 +115,23 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 | Benchmark an apartment in Croatia | Apartments in Crikvenica with a guest score of at least 9, for four adults and a week in June, lowest price first. | [croatia-apartments.json](examples/croatia-apartments.json) | [Run it](https://apify.com/knagymate/szallas-scraper) |
 | Measure demand on a holiday weekend | Hotels and pensions in and around Eger at Easter. Count the rows where `isSoldOut` is true and repeat the search as the date gets closer. | [holiday-availability.json](examples/holiday-availability.json) | [Run it](https://apify.com/knagymate/szallas-scraper) |
 
+## Integrations
+
+- **Make, Zapier and n8n**: send new prices to Google Sheets or Slack and compare `totalPrice` by `propertyId`.
+- **Apify API**: start runs and read results from your own code, as in the scripts above.
+- **AI agents**: let an assistant search Hungarian stays through the [Apify MCP server](https://mcp.apify.com).
+
 ## FAQ
 
 **What can I search for?** A city, region, lake or country in `search`, for example `Budapest`, `Balaton` or `Horvátország` (Croatia). You can also paste the link of a results page into `searchUrl`, for example `https://szallas.hu/budapest/hotelek?checkin=2027-01-10&checkout=2027-01-12&adults=2`. Single property names and pages are not supported.
 
 **Which dates are used if I leave them empty?** A one-night stay seven days from the day of the run. A stay can be up to 30 nights long.
 
-**Why do I see places outside my town?** For smaller towns Szallas.hu also lists places nearby. `distanceKm` is filled for these rows, so you can filter them out.
+**Why do I see places outside my town?** For smaller towns Szallas.hu also lists places nearby. `distanceKm` is filled for these rows, so you can filter them out. Or set `maxDistanceFromCenterKm` to `1`, `3` or `5`, which leaves out places farther from the center.
 
 **Why are some prices empty?** Sold-out properties stay in the results with `isSoldOut` set to true and have no price. All other prices are in Hungarian forints (HUF).
 
-**Can two runs of the same search show different prices?** Yes. In our tests some hotels were 10% cheaper in one of two runs a few minutes apart, while most prices were the same. Compare several runs before you act on a small change.
+**Can two runs of the same search show different prices?** Yes. Szallas.hu has lower, mobile-only prices for some properties, often about 10% less, and a run can return either price. Compare several runs before you act on a small change.
 
 **Which formats can I export?** JSON, CSV, Excel, XML, HTML and RSS from Apify Console or the API, or CSV and Excel with `to_csv.py`.
 
@@ -145,6 +143,10 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 
 - [Szallas.hu Reviews Scraper](https://apify.com/knagymate/szallas-reviews-scraper): full guest reviews.
 - [Agoda Hotel Scraper](https://apify.com/knagymate/fast-agoda-scraper): hotel prices on Agoda.
+
+## Support
+
+Found a bug or need another field? Open an issue on the [Issues tab of the Actor](https://apify.com/knagymate/szallas-scraper/issues). The [Store page](https://apify.com/knagymate/szallas-scraper) also shows the current price.
 
 ## License
 
