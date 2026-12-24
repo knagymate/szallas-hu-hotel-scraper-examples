@@ -1,0 +1,12 @@
+{
+  "search": "Crikvenica",
+  "checkIn": "2027-06-12",
+  "checkOut": "2027-06-19",
+  "adults": 4,
+  "propertyTypes": [
+    "apartment"
+  ],
+  "minReviewScore": "very_good",
+  "sortBy": "price_low_to_high",
+  "maxItems": 50
+}

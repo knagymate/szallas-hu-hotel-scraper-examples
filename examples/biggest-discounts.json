@@ -1,0 +1,10 @@
+{
+  "search": "Budapest",
+  "checkIn": "2027-03-05",
+  "checkOut": "2027-03-07",
+  "starRating": [
+    "4"
+  ],
+  "sortBy": "biggest_discount",
+  "maxItems": 30
+}

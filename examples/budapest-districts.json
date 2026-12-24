@@ -1,0 +1,17 @@
+{
+  "search": "Budapest",
+  "checkIn": "2027-04-09",
+  "checkOut": "2027-04-11",
+  "budapestDistricts": [
+    "V",
+    "VI",
+    "VII"
+  ],
+  "propertyTypes": [
+    "hotel"
+  ],
+  "minReviewScore": "good",
+  "freeCancellation": true,
+  "sortBy": "price_low_to_high",
+  "maxItems": 50
+}

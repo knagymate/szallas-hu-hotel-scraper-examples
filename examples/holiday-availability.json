@@ -1,0 +1,10 @@
+{
+  "search": "Eger",
+  "checkIn": "2027-03-26",
+  "checkOut": "2027-03-29",
+  "propertyTypes": [
+    "hotel",
+    "pension"
+  ],
+  "maxItems": 50
+}

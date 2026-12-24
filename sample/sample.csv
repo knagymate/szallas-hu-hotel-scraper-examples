@@ -1,0 +1,61 @@
+name,propertyType,address.country,address.city,starRating,distanceKm,reviewScore,reviewCount,boardType,totalPrice,pricePerNight,originalTotalPrice,discountPercent,priceCurrency,freeCancellation,acceptsSzepCard,isSoldOut,checkIn,checkOut,nights,adults,scrapedAt
+Hotel Villa Völgy Eger,hotel,Hungary,Eger,4,,9.1,3986,half_board,188913,62971,221457,14,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Villa Citadella Wellness Panzió Eger,pension,Hungary,Eger,,,9.7,3033,breakfast,109440,36480,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Indium City Panzió Eger,pension,Hungary,Eger,,,9.8,99,breakfast,170400,56800,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+E*Stella Hotel** és Vendégszobák Eger,hotel,Hungary,Eger,2,,9.6,1229,no_board,68100,22700,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Hotel Merlot Eger,hotel,Hungary,Eger,3,,9.6,88,breakfast,144613,48204.33,160181,9,HUF,False,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Erla Villa Boutique Hotel Eger,hotel,Hungary,Eger,4,,9.7,144,breakfast,194085,64695,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Margaréta Garden & Spa Eger,pension,Hungary,Eger,4,,9.6,320,breakfast,182750,60916.67,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+St. Kristóf Panzió Eger,pension,Hungary,Eger,3,,9.6,1760,no_board,90540,30180,,,HUF,False,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Servita Udvarház Eger,pension,Hungary,Eger,,,9.8,462,no_board,85500,28500,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Lumen Gasztropanzió**** Eger,pension,Hungary,Eger,,,9.9,71,breakfast,144630,48210,,,HUF,False,False,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Európa Panzió Eger,pension,Hungary,Eger,,,9.7,1040,breakfast,100500,33500,,,HUF,True,False,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Pipacs Fogadó Eger-Almár,pension,Hungary,Eger,,,9.9,47,no_board,64500,21500,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Bacchus Panzió Eger,pension,Hungary,Eger,,,9.4,788,breakfast,88500,29500,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Allure Hotel & Spa Eger,hotel,Hungary,Eger,4,,9,298,half_board,297936,99312,330540,9,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Spirit House **** Eger,pension,Hungary,Eger,,,9.9,639,breakfast,139635,46545,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Hotel Romantik Eger,hotel,Hungary,Eger,3,,9.4,775,breakfast,96000,32000,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+1552 Boutique Hotel Eger,hotel,Hungary,Eger,4,,9.7,87,breakfast,182801,60933.67,,,HUF,False,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Offi Ház Hotel Eger,hotel,Hungary,Eger,3,,9.1,210,breakfast,111000,37000,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Éden Panzió Eger,pension,Hungary,Eger,,,9.5,499,no_board,82200,27400,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Eged Panzió Eger,pension,Hungary,Eger,3,,9.4,46,breakfast,81972,27324,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Pátria Panzió Eger,pension,Hungary,Eger,,,9.9,29,breakfast,121500,40500,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+BarAnd Apartman Eger,pension,Hungary,Eger,,,9.9,55,no_board,100500,33500,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Végvári Hotel Eger,hotel,Hungary,Eger,3,,8.9,155,breakfast,105980,35326.67,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Hotel Unicornis Eger,hotel,Hungary,Eger,3,,9,2956,breakfast,139485,46495,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Excalibur Élményfogadó Eger,hotel,Hungary,Eger,4,,9.6,187,breakfast,124500,41500,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Centrooms Eger,hotel,Hungary,Eger,3,,8.3,12,breakfast,89100,29700,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Panoráma Hotel Noszvaj,hotel,Hungary,Noszvaj,3,8,9.5,1417,half_board,158880,52960,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Tündérkert Hotel Noszvaj,hotel,Hungary,Noszvaj,3,8.2,9.1,781,half_board,157493,52497.67,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+"Egri Korona Borház - Borfalu, Wellness Hotel és Kemping",hotel,Hungary,Demjén,4,9.8,9.3,1735,half_board,232950,77650,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Oxigén Family Hotel Noszvaj,hotel,Hungary,Noszvaj,4,8.2,8.8,647,half_board,255600,85200,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Nomád Hotel Noszvaj,hotel,Hungary,Noszvaj,,8.4,9.5,38,breakfast,221328,73776,,,HUF,False,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Thermal Park Egerszalók,hotel,Hungary,Egerszalók,3,6.5,9.3,3431,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Hunguest Saliris Egerszalók,hotel,Hungary,Egerszalók,4,5.8,9.2,3399,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Hotel Cascade Resort & Spa Demjén,hotel,Hungary,Demjén,4,7.5,9.3,2607,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Barrico Thermal Hotel Demjén,hotel,Hungary,Demjén,4,7.5,9.4,2381,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Villa Cuvée Egerszalók,pension,Hungary,Egerszalók,,5.6,9.8,496,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Tündérliget Egerszalók,pension,Hungary,Egerszalók,,5,9.7,532,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Hotel Síkfőkút Noszvaj,hotel,Hungary,Noszvaj,3,8.4,9.4,722,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Harmónia Panzió Bogács,pension,Hungary,Bogács,,11.8,9.9,270,no_board,72300,24100,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Alabástrom Panzió és Étterem Bogács,pension,Hungary,Bogács,,11.8,9,900,breakfast,102000,34000,,,HUF,True,False,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Gesztenyés Panzió Étterem Felsőtárkány,pension,Hungary,Felsőtárkány,,10.1,9.7,182,no_board,63600,21200,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Strand Hotel Bogács,hotel,Hungary,Bogács,3,11.7,9,722,breakfast,201000,67000,,,HUF,True,True,False,2027-03-26,2027-03-29,3,2,2026-12-23
+Vi-Li Panzió*** Maklár,pension,Hungary,Maklár,,11.4,9.9,14,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Öko-Park Panzió és Rendezvényközpont Szarvaskő,pension,Hungary,Szarvaskő,,10.2,8.9,173,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Vár Panzió Sirok,pension,Hungary,Sirok,2,14.6,9.5,413,,,,,,,,,True,2027-03-26,2027-03-29,3,2,2026-12-23
+Marmara Hotel Budapest,hotel,Hungary,Budapest,4,,9,831,no_board,92510,46255,135418,31,HUF,False,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Monastery Boutique Hotel Budapest,hotel,Hungary,Budapest,4,,9.9,16,breakfast,147391,73695.5,184239,20,HUF,True,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Hotel City Inn Budapest,hotel,Hungary,Budapest,4,,9.4,565,breakfast,72993,36496.5,91241,20,HUF,True,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Corvin Hotel Budapest - Corvin Wing,hotel,Hungary,Budapest,4,,9.2,155,no_board,71692,35846,89194,19,HUF,False,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Carlton Hotel Buda Castle**** Budapest,hotel,Hungary,Budapest,4,,9.8,6,no_board,88035,44017.5,106068,17,HUF,False,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Hotel Bristol Budapest,hotel,Hungary,Budapest,4,,9.4,3,breakfast,115704,57852,136122,15,HUF,False,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Verdi Budapest Aquincum,hotel,Hungary,Budapest,4,,8.7,347,no_board,102000,51000,120000,15,HUF,False,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Mamaison Vibe Hotel Downtown Budapest,hotel,Hungary,Budapest,4,,9.3,1,no_board,88613,44306.5,104250,15,HUF,True,False,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Danubius Hotel Hungaria City Center Budapest,hotel,Hungary,Budapest,4,,9.1,144,no_board,98187,49093.5,115514,15,HUF,False,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Hotel Memories OldTown,hotel,Hungary,Budapest,4,,9.5,5,breakfast,131196,65598,154350,15,HUF,False,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Mediterrán Hotel Budapest,hotel,Hungary,Budapest,4,,9.4,1547,no_board,58904,29452,67280,12,HUF,True,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Impulso Hotel by Mellow Mood Hotels Budapest,hotel,Hungary,Budapest,4,,9.5,518,breakfast,80129,40064.5,92102,13,HUF,True,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Smart Hotel Budapest & Apartments,hotel,Hungary,Budapest,4,,9.1,21,breakfast,83828,41914,93142,10,HUF,True,True,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Duna Garden Hotel es Étterem Budapest,hotel,Hungary,Budapest,4,,9.6,48,no_board,72262,36131,80293,10,HUF,False,False,False,2027-03-05,2027-03-07,2,2,2026-12-23
+Mera Hotel Budapest,hotel,Hungary,Budapest,4,,9.8,8,breakfast,119008,59504,130779,9,HUF,True,False,False,2027-03-05,2027-03-07,2,2,2026-12-23

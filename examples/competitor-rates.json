@@ -1,0 +1,12 @@
+{
+  "search": "Hévíz",
+  "checkIn": "2027-03-19",
+  "checkOut": "2027-03-21",
+  "propertyTypes": [
+    "hotel"
+  ],
+  "boardTypes": [
+    "half_board"
+  ],
+  "maxItems": 50
+}
